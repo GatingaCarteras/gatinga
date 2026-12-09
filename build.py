@@ -32,24 +32,29 @@ WA_ICON = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6
 
 
 FILTROS = """<div class="filters">
-<input id="q" type="search" placeholder="Buscar: Coach, negra, mochila..." aria-label="Buscar carteras">
+<input id="q" type="search" placeholder="Busca por marca, color o estilo" aria-label="Buscar carteras">
 <div class="chips" id="chips">
 <button data-min="0" data-max="999999" class="on">Todas</button>
-<button data-min="0" data-max="50">Hasta 50 Bs</button>
-<button data-min="51" data-max="200">51 a 200 Bs</button>
-<button data-min="201" data-max="1000">201 a 1000 Bs</button>
-<button data-min="1001" data-max="999999">Más de 1000 Bs</button>
-</div><p class="count" id="count"></p></div>"""
+<button data-min="300" data-max="999999">Especiales</button>
+<button data-min="51" data-max="299">De 51 a 299 Bs</button>
+<button data-min="0" data-max="50">Económicas, hasta 50 Bs</button>
+</div>
+<div class="chips" id="marcas">__MARCAS__</div>
+<p class="count" id="count"></p></div>"""
 
 SCRIPT = r"""<script>
-(function(){var q=document.getElementById('q'),chips=document.getElementById('chips'),cards=[].slice.call(document.querySelectorAll('#grid .card')),
-min=0,max=999999,n=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')};
-cards.forEach(function(c){c._t=n(c.dataset.t);c._p=+c.dataset.p});
-function go(){var t=n(q.value).split(/\s+/).filter(Boolean),k=0;cards.forEach(function(c){var ok=c._p>=min&&c._p<=max&&t.every(function(w){return c._t.indexOf(w)>-1});c.hidden=!ok;if(ok)k++});
+(function(){var q=document.getElementById('q'),chips=document.getElementById('chips'),marcas=document.getElementById('marcas'),
+cards=[].slice.call(document.querySelectorAll('#grid .card')),min=0,max=999999,marca='',
+n=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')};
+cards.forEach(function(c){c._t=n(c.dataset.t);c._p=+c.dataset.p;c._m=c.dataset.m});
+function go(){var t=n(q.value).split(/\s+/).filter(Boolean),k=0;cards.forEach(function(c){var ok=c._p>=min&&c._p<=max&&(!marca||c._m==marca)&&t.every(function(w){return c._t.indexOf(w)>-1});c.hidden=!ok;if(ok)k++});
 document.getElementById('count').textContent=k+(k==1?' cartera':' carteras');document.getElementById('nada').hidden=k>0}
-q.addEventListener('input',go);chips.addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;
-[].forEach.call(chips.children,function(x){x.classList.remove('on')});b.classList.add('on');min=+b.dataset.min;max=+b.dataset.max;go()});go()})();
-</script>"""
+q.addEventListener('input',go);
+chips.addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;
+[].forEach.call(chips.children,function(x){x.classList.remove('on')});b.classList.add('on');min=+b.dataset.min;max=+b.dataset.max;go()});
+marcas.addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;var ya=b.classList.contains('on');
+[].forEach.call(marcas.children,function(x){x.classList.remove('on')});marca=ya?'':b.dataset.m;if(!ya)b.classList.add('on');go()});go()})();
+</script>""".replace("\\\\", "\\")
 
 
 def e(s):
@@ -93,7 +98,15 @@ def portada_og(dst):
     im.save(dst, "JPEG", quality=88)
 
 
-def pagina(titulo, desc, url, og_img, cuerpo, prof=""):
+FUENTES = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+           '<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;1,6..96,500;1,6..96,600'
+           '&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">')
+
+
+def pagina(titulo, desc, url, og_img, cuerpo, prof="", cabecera=None):
+    if cabecera is None:
+        cabecera = (f'<a class="barra" href="{prof or "./"}"><img src="{prof}assets/logo.png" alt="" width="46" height="46">'
+                    f'<span>{e(NOMBRE)}</span></a>')
     return f"""<!DOCTYPE html>
 <html lang="es-BO">
 <head>
@@ -110,15 +123,18 @@ def pagina(titulo, desc, url, og_img, cuerpo, prof=""):
 <meta property="og:image" content="{e(og_img)}">
 <meta property="og:locale" content="es_BO">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5a0f2e">
 <link rel="icon" href="{prof}assets/icon.png">
 <link rel="apple-touch-icon" href="{prof}assets/icon.png">
+{FUENTES}
 <link rel="stylesheet" href="{prof}assets/style.css">
 </head>
 <body>
-<header class="top"><a href="{prof or './'}"><img class="logo" src="{prof}assets/logo.png" alt="Gatinga Carteras" width="120" height="120"></a>
-<p class="tag">{e(LEMA)}</p></header>
+{cabecera}
 {cuerpo}
-<footer>{e(NOMBRE)} · Santa Cruz de la Sierra (Radial 26) · WhatsApp 78422940 · Envíos y delivery<br><a href="https://www.instagram.com/gatingacarteras/">Instagram @gatingacarteras</a></footer>
+<footer><p class="firma">{e(NOMBRE)}</p>
+<p>Santa Cruz de la Sierra, Radial 26. Envíos y delivery.</p>
+<p>WhatsApp <a href="https://wa.me/{WHATSAPP}">78422940</a> y en Instagram <a href="https://www.instagram.com/gatingacarteras/">@gatingacarteras</a></p></footer>
 </body>
 </html>
 """
@@ -135,7 +151,9 @@ def main():
     portada_og(OUT / "img" / "portada.jpg")
 
     tarjetas, urls = [], [f"{BASE_URL}/"]
-    for b in bags:
+    destacadas = []
+    conteo = {}
+    for b in sorted(bags, key=lambda x: -(x.get("precio") or 0) if isinstance(x.get("precio"), (int, float)) else 0):
         slug, nombre = b["slug"], b["nombre"]
         vendida = b.get("estado", "disponible") == "vendida"
         precio = precio_txt(b.get("precio"))
@@ -172,7 +190,7 @@ def main():
             acciones = (f'<div class="actions"><a class="btn" href="{e(wa_link(msg))}">{WA_ICON} Pedir por WhatsApp</a>'
                         f'<a class="btn ghost" href="../../">Ver más carteras</a></div>'
                         f'<p class="note">Pieza única. Te confirmamos disponibilidad al instante.</p>')
-        marca = f'<p class="tag" style="margin:0 0 .3rem">{e(b["marca"])}</p>' if b.get("marca") else ""
+        marca = f'<p class="marca">{e(b["marca"])}</p>' if b.get("marca") else ""
         hint = '<p class="hint">Desliza para ver más fotos</p>' if len(medios) > 1 else ""
         cuerpo = f"""<main><article class="detail">
 <div><div class="gallery">{''.join(medios)}</div>{hint}</div>
@@ -187,23 +205,43 @@ def main():
         if not vendida:
             pnum = b.get("precio") if isinstance(b.get("precio"), (int, float)) else 0
             busca = e(f'{nombre} {b.get("marca", "")} {desc}'.lower())
-            tarjetas.append(f'<a class="card" data-p="{pnum:g}" data-t="{busca}" href="cartera/{slug}/"><img src="img/{slug}/mini.jpg" alt="{e(nombre)}" '
-                            f'loading="lazy"><div class="info"><p class="name">{e(nombre)}</p>'
+            m = b.get("marca") or ""
+            if m:
+                conteo[m] = conteo.get(m, 0) + 1
+                if m not in [d[0] for d in destacadas] and len(destacadas) < 3:
+                    destacadas.append((m, slug, nombre))
+            pm = f'<p class="marca">{e(m)}</p>' if m else ""
+            tarjetas.append(f'<a class="card" data-p="{pnum:g}" data-m="{e(m)}" data-t="{busca}" href="cartera/{slug}/">'
+                            f'<img src="img/{slug}/mini.jpg" alt="{e(nombre)}" loading="lazy" width="600" height="750">'
+                            f'<div class="info">{pm}<p class="name">{e(nombre)}</p>'
                             f'<p class="price">{e(precio)}</p></div></a>')
 
     saludo = wa_link("Hola, vi el catálogo de Gatinga. ¿Qué carteras tienen disponibles?")
     if tarjetas:
-        centro = (f'<p class="intro">Cada cartera es pieza única. Toca la que te guste y escríbenos por WhatsApp.</p>'
-                  f'{FILTROS}<div class="grid" id="grid">{"".join(tarjetas)}</div>'
-                  f'<p class="intro" id="nada" hidden>No encontramos carteras con ese filtro. Prueba con otro.</p>{SCRIPT}')
+        top = sorted(conteo.items(), key=lambda kv: -kv[1])
+        marcas = "".join(f'<button data-m="{e(m)}">{e(m)}</button>' for m, k in top if k >= 2)
+        centro = (f'<h2 class="titulo" id="catalogo">Elige la tuya</h2>'
+                  f'<p class="intro">Toca la que te guste y pídela por WhatsApp. Te respondemos al momento.</p>'
+                  f'{FILTROS.replace("__MARCAS__", marcas)}<div class="grid" id="grid">{"".join(tarjetas)}</div>'
+                  f'<p class="intro" id="nada" hidden>No hay carteras con ese filtro. Prueba con otro.</p>{SCRIPT}')
+        nombres = [m for m, _ in top[:4]]
+        lista = ", ".join(nombres[:-1]) + " y " + nombres[-1] if len(nombres) > 1 else "".join(nombres)
+        arcos = "".join(f'<a href="cartera/{sl}/"><img src="img/{sl}/mini.jpg" alt="{e(nm)}" width="600" height="750"></a>'
+                        for _, sl, nm in destacadas)
+        cabecera = (f'<header class="hero"><img class="sello" src="assets/logo.png" alt="{e(NOMBRE)}" width="104" height="104">'
+                    f'<h1>Tu próxima cartera ya está en Santa Cruz</h1>'
+                    f'<p>{e(lista)} y muchas más. Cada una es pieza única: la que te gusta hoy, mañana puede ser de otra.</p>'
+                    f'<a class="ir" href="#catalogo">Ver las {len(tarjetas)} carteras</a>'
+                    f'<div class="arcos">{arcos}</div></header><div class="tras-hero"></div>')
     else:
         centro = (f'<div class="empty"><h2 style="margin-top:0">Estamos subiendo las carteras</h2>'
                   f'<p>Muy pronto vas a poder ver aquí todos los modelos. Mientras tanto, escríbenos y te mostramos '
                   f'las disponibles.</p><a class="btn" href="{e(saludo)}">{WA_ICON} Escribir por WhatsApp</a></div>')
+        cabecera = None
     flot = f'<a class="btn float" href="{e(saludo)}" aria-label="Escribir por WhatsApp">{WA_ICON} WhatsApp</a>' if tarjetas else ""
     (OUT / "index.html").write_text(
         pagina(NOMBRE, "Carteras y bolsos en Santa Cruz, Bolivia. Piezas únicas. Mira el catálogo y pide por WhatsApp.",
-               f"{BASE_URL}/", f"{BASE_URL}/img/portada.jpg", f"<main>{centro}</main>{flot}"), encoding="utf-8")
+               f"{BASE_URL}/", f"{BASE_URL}/img/portada.jpg", f"<main>{centro}</main>{flot}", cabecera=cabecera), encoding="utf-8")
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{e(u)}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
