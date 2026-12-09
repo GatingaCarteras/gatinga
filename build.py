@@ -31,6 +31,27 @@ WA_ICON = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6
            'c1 .3 2.1.5 3.2.5 5.5 0 10-4 10-9s-4.5-9-10-9z"/></svg>')
 
 
+FILTROS = """<div class="filters">
+<input id="q" type="search" placeholder="Buscar: Coach, negra, mochila..." aria-label="Buscar carteras">
+<div class="chips" id="chips">
+<button data-min="0" data-max="999999" class="on">Todas</button>
+<button data-min="0" data-max="50">Hasta 50 Bs</button>
+<button data-min="51" data-max="200">51 a 200 Bs</button>
+<button data-min="201" data-max="1000">201 a 1000 Bs</button>
+<button data-min="1001" data-max="999999">Más de 1000 Bs</button>
+</div><p class="count" id="count"></p></div>"""
+
+SCRIPT = r"""<script>
+(function(){var q=document.getElementById('q'),chips=document.getElementById('chips'),cards=[].slice.call(document.querySelectorAll('#grid .card')),
+min=0,max=999999,n=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')};
+cards.forEach(function(c){c._t=n(c.dataset.t);c._p=+c.dataset.p});
+function go(){var t=n(q.value).split(/\s+/).filter(Boolean),k=0;cards.forEach(function(c){var ok=c._p>=min&&c._p<=max&&t.every(function(w){return c._t.indexOf(w)>-1});c.hidden=!ok;if(ok)k++});
+document.getElementById('count').textContent=k+(k==1?' cartera':' carteras');document.getElementById('nada').hidden=k>0}
+q.addEventListener('input',go);chips.addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;
+[].forEach.call(chips.children,function(x){x.classList.remove('on')});b.classList.add('on');min=+b.dataset.min;max=+b.dataset.max;go()});go()})();
+</script>"""
+
+
 def e(s):
     return html.escape(str(s), quote=True)
 
@@ -163,14 +184,17 @@ def main():
         dst.write_text(pagina(titulo, desc, url, f"{BASE_URL}/img/{slug}/og.jpg", cuerpo, "../../"), encoding="utf-8")
 
         if not vendida:
-            tarjetas.append(f'<a class="card" href="cartera/{slug}/"><img src="img/{slug}/mini.jpg" alt="{e(nombre)}" '
+            pnum = b.get("precio") if isinstance(b.get("precio"), (int, float)) else 0
+            busca = e(f'{nombre} {b.get("marca", "")} {desc}'.lower())
+            tarjetas.append(f'<a class="card" data-p="{pnum:g}" data-t="{busca}" href="cartera/{slug}/"><img src="img/{slug}/mini.jpg" alt="{e(nombre)}" '
                             f'loading="lazy"><div class="info"><p class="name">{e(nombre)}</p>'
                             f'<p class="price">{e(precio)}</p></div></a>')
 
     saludo = wa_link("Hola, vi el catálogo de Gatinga. ¿Qué carteras tienen disponibles?")
     if tarjetas:
         centro = (f'<p class="intro">Cada cartera es pieza única. Toca la que te guste y escríbenos por WhatsApp.</p>'
-                  f'<div class="grid">{"".join(tarjetas)}</div>')
+                  f'{FILTROS}<div class="grid" id="grid">{"".join(tarjetas)}</div>'
+                  f'<p class="intro" id="nada" hidden>No encontramos carteras con ese filtro. Prueba con otro.</p>{SCRIPT}')
     else:
         centro = (f'<div class="empty"><h2 style="margin-top:0">Estamos subiendo las carteras</h2>'
                   f'<p>Muy pronto vas a poder ver aquí todos los modelos. Mientras tanto, escríbenos y te mostramos '

@@ -1,1 +1,1634 @@
-[]
+[
+ {
+  "slug": "cartera-negra-con-mostacillas-30",
+  "nombre": "Cartera negra con mostacillas",
+  "precio": 30,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-aldo-verde-claro-con-cadena-550",
+  "nombre": "Cartera Aldo verde claro con cadena",
+  "precio": 550,
+  "marca": "Aldo",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-negra-croco-con-cadena-250",
+  "nombre": "Cartera negra croco con cadena",
+  "precio": 250,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-tory-burch-cafe-1200",
+  "nombre": "Cartera Tory Burch café",
+  "precio": 1200,
+  "marca": "Tory Burch",
+  "descripcion": "Cuero.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "tote-marc-jacobs-negro-1200",
+  "nombre": "Tote Marc Jacobs negro",
+  "precio": 1200,
+  "marca": "Marc Jacobs",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "mochila-kate-spade-color-vino-980",
+  "nombre": "Mochila Kate Spade color vino",
+  "precio": 980,
+  "marca": "Kate Spade",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "tote-michael-kors-cafe-con-monedero-350",
+  "nombre": "Tote Michael Kors café con monedero",
+  "precio": 350,
+  "marca": "Michael Kors",
+  "descripcion": "Tiene un detalle. Pídenos fotos por WhatsApp.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-coach-negra-grabada-2300",
+  "nombre": "Cartera Coach negra grabada",
+  "precio": 2300,
+  "marca": "Coach",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "sobre-coach-negro-croco-con-cadena-1350",
+  "nombre": "Sobre Coach negro croco con cadena",
+  "precio": 1350,
+  "marca": "Coach",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-coach-negra-980",
+  "nombre": "Bandolera Coach negra",
+  "precio": 980,
+  "marca": "Coach",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-tory-burch-negra-850",
+  "nombre": "Bandolera Tory Burch negra",
+  "precio": 850,
+  "marca": "Tory Burch",
+  "descripcion": "Antifluido.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "sobre-coach-chocolate-claro-con-cadena-1800",
+  "nombre": "Sobre Coach chocolate claro con cadena",
+  "precio": 1800,
+  "marca": "Coach",
+  "descripcion": "Color chocolate claro.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-coach-negra-con-tiro-largo-950",
+  "nombre": "Cartera Coach negra con tiro largo",
+  "precio": 950,
+  "marca": "Coach",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-coach-cafe-980",
+  "nombre": "Bandolera Coach café",
+  "precio": 980,
+  "marca": "Coach",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-tory-burch-negro-tipo-saco-950",
+  "nombre": "Bolso Tory Burch negro tipo saco",
+  "precio": 950,
+  "marca": "Tory Burch",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "tote-coach-negro-con-cadena-1300",
+  "nombre": "Tote Coach negro con cadena",
+  "precio": 1300,
+  "marca": "Coach",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "mochila-coach-negra-1600",
+  "nombre": "Mochila Coach negra",
+  "precio": 1600,
+  "marca": "Coach",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-guess-negra-acolchada-con-tachas-650",
+  "nombre": "Cartera Guess negra acolchada con tachas",
+  "precio": 650,
+  "marca": "Guess",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-plateada-fruncida-40",
+  "nombre": "Cartera plateada fruncida",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-coach-negra-con-cadena-dorada-1800",
+  "nombre": "Cartera Coach negra con cadena dorada",
+  "precio": 1800,
+  "marca": "Coach",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-negra-de-charol-40",
+  "nombre": "Cartera negra de charol",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "sobre-de-mano-con-lunares-40",
+  "nombre": "Sobre de mano con lunares",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "Sobre de mano.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-coach-negra-de-mano-con-tiro-1950",
+  "nombre": "Cartera Coach negra de mano con tiro",
+  "precio": 1950,
+  "marca": "Coach",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "tote-coach-negro-tamano-oficio-1450",
+  "nombre": "Tote Coach negro tamaño oficio",
+  "precio": 1450,
+  "marca": "Coach",
+  "descripcion": "Tamaño oficio.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "tote-coach-cafe-con-franja-2500",
+  "nombre": "Tote Coach café con franja",
+  "precio": 2500,
+  "marca": "Coach",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "mochila-cruzada-everest-rosada-y-negra-40",
+  "nombre": "Mochila cruzada Everest rosada y negra",
+  "precio": 40,
+  "marca": "Everest",
+  "descripcion": "Tiro estilo perchero.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-longchamp-de-cuero-cafe-1500",
+  "nombre": "Cartera Longchamp de cuero café",
+  "precio": 1500,
+  "marca": "Longchamp",
+  "descripcion": "Toda de cuero.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-kate-spade-bordo-1350",
+  "nombre": "Cartera Kate Spade bordó",
+  "precio": 1350,
+  "marca": "Kate Spade",
+  "descripcion": "Cuero volcado.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "tote-coach-negro-tamano-carta-1250",
+  "nombre": "Tote Coach negro tamaño carta",
+  "precio": 1250,
+  "marca": "Coach",
+  "descripcion": "Tamaño carta.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "mochila-galaxia-40",
+  "nombre": "Mochila galaxia",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "Tamaño oficio.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "mochila-para-nino-40",
+  "nombre": "Mochila para niño",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "Para niño.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-de-cuero-gris-40",
+  "nombre": "Cartera de cuero gris",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "Cuero.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-b-makowsky-gris-claro-350",
+  "nombre": "Cartera B. Makowsky gris claro",
+  "precio": 350,
+  "marca": "B. Makowsky",
+  "descripcion": "Cuero.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-tipo-baul-fucsia-estampada-100",
+  "nombre": "Cartera tipo baúl fucsia estampada",
+  "precio": 100,
+  "marca": "",
+  "descripcion": "Tamaño agenda de mano.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-simply-vera-vera-wang-negra-130",
+  "nombre": "Cartera Simply Vera Vera Wang negra",
+  "precio": 130,
+  "marca": "Simply Vera Vera Wang",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "tote-marc-jacobs-negro-pequeno-1700",
+  "nombre": "Tote Marc Jacobs negro pequeño",
+  "precio": 1700,
+  "marca": "Marc Jacobs",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-negra-acolchada-con-cadena-150",
+  "nombre": "Cartera negra acolchada con cadena",
+  "precio": 150,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-aldo-blanca-780",
+  "nombre": "Cartera Aldo blanca",
+  "precio": 780,
+  "marca": "Aldo",
+  "descripcion": "Nueva. Doble tiro, cross body.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-cafe-acolchada-con-cadena-gruesa-130",
+  "nombre": "Cartera café acolchada con cadena gruesa",
+  "precio": 130,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-aldo-cafe-estampada-780",
+  "nombre": "Cartera Aldo café estampada",
+  "precio": 780,
+  "marca": "Aldo",
+  "descripcion": "Nueva.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-michael-kors-crema-con-borla-350",
+  "nombre": "Cartera Michael Kors crema con borla",
+  "precio": 350,
+  "marca": "Michael Kors",
+  "descripcion": "Cuero.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-nautica-negra-230",
+  "nombre": "Cartera Nautica negra",
+  "precio": 230,
+  "marca": "Nautica",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-negra-con-tiro-largo-130",
+  "nombre": "Cartera negra con tiro largo",
+  "precio": 130,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-verde-lima-trenzada-40",
+  "nombre": "Cartera verde lima trenzada",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "sobre-rojo-40",
+  "nombre": "Sobre rojo",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-beige-40",
+  "nombre": "Bandolera beige",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-roja-40",
+  "nombre": "Bandolera roja",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-gris-oscuro-40",
+  "nombre": "Bolso gris oscuro",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-michael-kors-cafe-200",
+  "nombre": "Cartera Michael Kors café",
+  "precio": 200,
+  "marca": "Michael Kors",
+  "descripcion": "Cuero.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-baul-a-cuadros-gris-40",
+  "nombre": "Bolso baúl a cuadros gris",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-azul-fruncida-40",
+  "nombre": "Cartera azul fruncida",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-tornasol-con-cadena-40",
+  "nombre": "Cartera tornasol con cadena",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "sobre-negro-de-charol-con-cadena-40",
+  "nombre": "Sobre negro de charol con cadena",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-azul-30",
+  "nombre": "Bandolera azul",
+  "precio": 30,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-color-chocolate-40",
+  "nombre": "Bandolera color chocolate",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "Color chocolate.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-charles-y-keith-fucsia-acolchada-150",
+  "nombre": "Cartera Charles & Keith fucsia acolchada",
+  "precio": 150,
+  "marca": "Charles & Keith",
+  "descripcion": "Se hace baguette.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-blanca-media-luna-20",
+  "nombre": "Cartera blanca media luna",
+  "precio": 20,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "billetera-coach-blanca-550",
+  "nombre": "Billetera Coach blanca",
+  "precio": 550,
+  "marca": "Coach",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-blanca-y-cafe-70",
+  "nombre": "Bandolera blanca y café",
+  "precio": 70,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-azul-grisaceo-40",
+  "nombre": "Bandolera azul grisáceo",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-steve-madden-cafe-con-mini-cartera-650",
+  "nombre": "Cartera Steve Madden café con mini cartera",
+  "precio": 650,
+  "marca": "Steve Madden",
+  "descripcion": "Nueva.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-tommy-hilfiger-de-gamuza-cafe-850",
+  "nombre": "Cartera Tommy Hilfiger de gamuza café",
+  "precio": 850,
+  "marca": "Tommy Hilfiger",
+  "descripcion": "Gamuza. Nueva.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-tommy-hilfiger-de-gamuza-cafe-850",
+  "nombre": "Bolso Tommy Hilfiger de gamuza café",
+  "precio": 850,
+  "marca": "Tommy Hilfiger",
+  "descripcion": "Gamuza. Nueva.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-tommy-hilfiger-cafe-oscuro-con-tiro-850",
+  "nombre": "Cartera Tommy Hilfiger café oscuro con tiro",
+  "precio": 850,
+  "marca": "Tommy Hilfiger",
+  "descripcion": "Nueva.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "tote-tommy-hilfiger-cafe-oscuro-850",
+  "nombre": "Tote Tommy Hilfiger café oscuro",
+  "precio": 850,
+  "marca": "Tommy Hilfiger",
+  "descripcion": "Nueva.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-hym-gris-con-cadena-50",
+  "nombre": "Cartera H&M gris con cadena",
+  "precio": 50,
+  "marca": "H&M",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-michael-kors-gris-280",
+  "nombre": "Bandolera Michael Kors gris",
+  "precio": 280,
+  "marca": "Michael Kors",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-michael-kors-azul-120",
+  "nombre": "Cartera Michael Kors azul",
+  "precio": 120,
+  "marca": "Michael Kors",
+  "descripcion": "Original. Tiene un detalle. Pídenos fotos por WhatsApp.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-negro-con-mono-50",
+  "nombre": "Bolso negro con moño",
+  "precio": 50,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-negra-de-hombro-con-bolsillo-150",
+  "nombre": "Cartera negra de hombro con bolsillo",
+  "precio": 150,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "tote-anne-klein-animal-print-150",
+  "nombre": "Tote Anne Klein animal print",
+  "precio": 150,
+  "marca": "Anne Klein",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-dooney-y-bourke-negro-con-monedero-1200",
+  "nombre": "Bolso Dooney & Bourke negro con monedero",
+  "precio": 1200,
+  "marca": "Dooney & Bourke",
+  "descripcion": "Cuero. Se hace de hombro.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-anne-klein-negra-130",
+  "nombre": "Cartera Anne Klein negra",
+  "precio": 130,
+  "marca": "Anne Klein",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-de-cuero-cafe-claro-890",
+  "nombre": "Cartera de cuero café claro",
+  "precio": 890,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-coach-negra-con-flores-450",
+  "nombre": "Cartera Coach negra con flores",
+  "precio": 450,
+  "marca": "Coach",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "rinonera-victoria-s-secret-negra-170",
+  "nombre": "Riñonera Victoria's Secret negra",
+  "precio": 170,
+  "marca": "Victoria's Secret",
+  "descripcion": "Riñonera.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-coach-cafe-y-blanco-960",
+  "nombre": "Cartera Coach café y blanco",
+  "precio": 960,
+  "marca": "Coach",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-negra-con-hebilla-150",
+  "nombre": "Bandolera negra con hebilla",
+  "precio": 150,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-redonda-animal-print-80",
+  "nombre": "Cartera redonda animal print",
+  "precio": 80,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-de-mano-de-gamuza-40",
+  "nombre": "Cartera de mano de gamuza",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "De mano, gamuza. Entra el celular.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-steve-madden-gris-topo-270",
+  "nombre": "Cartera Steve Madden gris topo",
+  "precio": 270,
+  "marca": "Steve Madden",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-fucsia-acolchada-con-cadena-330",
+  "nombre": "Cartera fucsia acolchada con cadena",
+  "precio": 330,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-negro-de-hombro-40",
+  "nombre": "Bolso negro de hombro",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-croco-color-chocolate-40",
+  "nombre": "Bandolera croco color chocolate",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "Color chocolate.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-naranja-calado-40",
+  "nombre": "Bolso naranja calado",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "porta-celular-mostaza-40",
+  "nombre": "Porta celular mostaza",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-dkny-cafe-240",
+  "nombre": "Cartera DKNY café",
+  "precio": 240,
+  "marca": "DKNY",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-coach-cafe-plana-170",
+  "nombre": "Bandolera Coach café plana",
+  "precio": 170,
+  "marca": "Coach",
+  "descripcion": "Original.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-gris-40",
+  "nombre": "Bandolera gris",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-negro-pequeno-trenzado-40",
+  "nombre": "Bolso negro pequeño trenzado",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-verde-oliva-40",
+  "nombre": "Bandolera verde oliva",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-bordo-calada-40",
+  "nombre": "Bandolera bordó calada",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-negra-con-cierre-40",
+  "nombre": "Bandolera negra con cierre",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-negro-con-pata-de-gallo-40",
+  "nombre": "Bolso negro con pata de gallo",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-negra-con-corderito-40",
+  "nombre": "Cartera negra con corderito",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-azul-marino-40",
+  "nombre": "Bandolera azul marino",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-celeste-70",
+  "nombre": "Cartera celeste",
+  "precio": 70,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-strada-negra-con-cadena-100",
+  "nombre": "Cartera Strada negra con cadena",
+  "precio": 100,
+  "marca": "Strada",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-crema-40",
+  "nombre": "Bolso crema",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "sobre-azul-marino-40",
+  "nombre": "Sobre azul marino",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "Azul marino.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-negra-rectangular-70",
+  "nombre": "Bandolera negra rectangular",
+  "precio": 70,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-pequena-negra-con-tarjetero-40",
+  "nombre": "Cartera pequeña negra con tarjetero",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-gris-peludo-70",
+  "nombre": "Bolso gris peludo",
+  "precio": 70,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "sobre-plateado-tornasol-50",
+  "nombre": "Sobre plateado tornasol",
+  "precio": 50,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-anne-klein-blanca-con-rojo-130",
+  "nombre": "Cartera Anne Klein blanca con rojo",
+  "precio": 130,
+  "marca": "Anne Klein",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-a-cuadros-crema-60",
+  "nombre": "Bandolera a cuadros crema",
+  "precio": 60,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-verde-oliva-con-frase-70",
+  "nombre": "Cartera verde oliva con frase",
+  "precio": 70,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-negra-con-broche-y-tiro-100",
+  "nombre": "Cartera negra con broche y tiro",
+  "precio": 100,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-beige-media-luna-120",
+  "nombre": "Cartera beige media luna",
+  "precio": 120,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-de-gamuza-cafe-con-cadena-90",
+  "nombre": "Cartera de gamuza café con cadena",
+  "precio": 90,
+  "marca": "",
+  "descripcion": "Gamuza.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-color-topo-con-bolsillos-90",
+  "nombre": "Bolso color topo con bolsillos",
+  "precio": 90,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-estampada-con-flores-bordadas-100",
+  "nombre": "Bandolera estampada con flores bordadas",
+  "precio": 100,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-cafe-estampada-100",
+  "nombre": "Bandolera café estampada",
+  "precio": 100,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-dkny-cafe-con-cadena-250",
+  "nombre": "Cartera DKNY café con cadena",
+  "precio": 250,
+  "marca": "DKNY",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "tote-michael-kors-negro-de-charol-850",
+  "nombre": "Tote Michael Kors negro de charol",
+  "precio": 850,
+  "marca": "Michael Kors",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-cafe-bordada-40",
+  "nombre": "Cartera café bordada",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-baul-estampada-pequena-170",
+  "nombre": "Cartera baúl estampada pequeña",
+  "precio": 170,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-aigner-crema-120",
+  "nombre": "Cartera Aigner crema",
+  "precio": 120,
+  "marca": "Aigner",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-fucsia-con-cafe-30",
+  "nombre": "Cartera fucsia con café",
+  "precio": 30,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-negra-con-flores-bordadas-y-tachas-40",
+  "nombre": "Cartera negra con flores bordadas y tachas",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-fucsia-30",
+  "nombre": "Bandolera fucsia",
+  "precio": 30,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-beige-con-borla-30",
+  "nombre": "Bandolera beige con borla",
+  "precio": 30,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-aigner-de-cuero-negra-40",
+  "nombre": "Cartera Aigner de cuero negra",
+  "precio": 40,
+  "marca": "Aigner",
+  "descripcion": "Cuero.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "tote-dkny-tamano-oficio-420",
+  "nombre": "Tote DKNY tamaño oficio",
+  "precio": 420,
+  "marca": "DKNY",
+  "descripcion": "Tamaño oficio.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-negra-de-charol-baguette-40",
+  "nombre": "Cartera negra de charol baguette",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "tote-floral-170",
+  "nombre": "Tote floral",
+  "precio": 170,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "mochila-azul-marino-estampada-150",
+  "nombre": "Mochila azul marino estampada",
+  "precio": 150,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-negra-de-hombro-con-broche-50",
+  "nombre": "Cartera negra de hombro con broche",
+  "precio": 50,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-de-cuero-cafe-40",
+  "nombre": "Cartera de cuero café",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-negra-de-hombro-40",
+  "nombre": "Cartera negra de hombro",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-fucsia-40",
+  "nombre": "Bolso fucsia",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-color-bronce-40",
+  "nombre": "Cartera color bronce",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "tote-giani-bernini-estampado-100",
+  "nombre": "Tote Giani Bernini estampado",
+  "precio": 100,
+  "marca": "Giani Bernini",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-bordo-de-hombro-60",
+  "nombre": "Cartera bordó de hombro",
+  "precio": 60,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-dorada-con-hebillas-50",
+  "nombre": "Cartera dorada con hebillas",
+  "precio": 50,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-marc-new-york-negra-130",
+  "nombre": "Cartera Marc New York negra",
+  "precio": 130,
+  "marca": "Marc New York",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "tote-dkny-cafe-y-crema-180",
+  "nombre": "Tote DKNY café y crema",
+  "precio": 180,
+  "marca": "DKNY",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-b-makowsky-crema-y-negro-100",
+  "nombre": "Cartera B. Makowsky crema y negro",
+  "precio": 100,
+  "marca": "B. Makowsky",
+  "descripcion": "Cuero.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-bordo-con-cadena-40",
+  "nombre": "Bandolera bordó con cadena",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "Tiene un detalle. Pídenos fotos por WhatsApp.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-plateado-40",
+  "nombre": "Bolso plateado",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-rosetti-negra-70",
+  "nombre": "Bandolera Rosetti negra",
+  "precio": 70,
+  "marca": "Rosetti",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-cafe-con-broche-80",
+  "nombre": "Cartera café con broche",
+  "precio": 80,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "sobre-estampado-con-cadena-70",
+  "nombre": "Sobre estampado con cadena",
+  "precio": 70,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-rosada-con-cadena-80",
+  "nombre": "Cartera rosada con cadena",
+  "precio": 80,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-charles-y-keith-beige-130",
+  "nombre": "Cartera Charles & Keith beige",
+  "precio": 130,
+  "marca": "Charles & Keith",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-blanca-doble-funcion-130",
+  "nombre": "Cartera blanca doble función",
+  "precio": 130,
+  "marca": "",
+  "descripcion": "Doble función.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-color-topo-y-negro-140",
+  "nombre": "Bolso color topo y negro",
+  "precio": 140,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-negra-con-tachas-110",
+  "nombre": "Cartera negra con tachas",
+  "precio": 110,
+  "marca": "",
+  "descripcion": "Se hace baguette.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-plateada-acolchada-con-cadena-130",
+  "nombre": "Cartera plateada acolchada con cadena",
+  "precio": 130,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-charles-y-keith-rosa-palo-170",
+  "nombre": "Cartera Charles & Keith rosa palo",
+  "precio": 170,
+  "marca": "Charles & Keith",
+  "descripcion": "Antifluido.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-brillante-arcoiris-con-cadena-120",
+  "nombre": "Cartera brillante arcoíris con cadena",
+  "precio": 120,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "sobre-grande-estampado-80",
+  "nombre": "Sobre grande estampado",
+  "precio": 80,
+  "marca": "",
+  "descripcion": "Sobre grande.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-michael-kors-crema-con-cadena-230",
+  "nombre": "Cartera Michael Kors crema con cadena",
+  "precio": 230,
+  "marca": "Michael Kors",
+  "descripcion": "Tiene un leve detalle. Pídenos fotos por WhatsApp.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-guess-negra-con-tiro-450",
+  "nombre": "Cartera Guess negra con tiro",
+  "precio": 450,
+  "marca": "Guess",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-bordo-con-borla-70",
+  "nombre": "Bandolera bordó con borla",
+  "precio": 70,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-bebe-corazon-roja-150",
+  "nombre": "Cartera Bebe corazón roja",
+  "precio": 150,
+  "marca": "Bebe",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-gris-con-hebilla-50",
+  "nombre": "Cartera gris con hebilla",
+  "precio": 50,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-cafe-con-bolsillos-50",
+  "nombre": "Bandolera café con bolsillos",
+  "precio": 50,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "tote-negro-floral-80",
+  "nombre": "Tote negro floral",
+  "precio": 80,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-marc-jacobs-negra-pequena-350",
+  "nombre": "Bandolera Marc Jacobs negra pequeña",
+  "precio": 350,
+  "marca": "Marc Jacobs",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-negra-con-cadena-plateada-250",
+  "nombre": "Cartera negra con cadena plateada",
+  "precio": 250,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-a-new-day-verde-oscuro-130",
+  "nombre": "Cartera A New Day verde oscuro",
+  "precio": 130,
+  "marca": "A New Day",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-negra-con-bolsillo-80",
+  "nombre": "Bandolera negra con bolsillo",
+  "precio": 80,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-negra-con-flor-30",
+  "nombre": "Bandolera negra con flor",
+  "precio": 30,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-tejido-color-paja-30",
+  "nombre": "Bolso tejido color paja",
+  "precio": 30,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-verde-40",
+  "nombre": "Cartera verde",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-gris-celeste-40",
+  "nombre": "Bandolera gris celeste",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-tejido-azul-40",
+  "nombre": "Bolso tejido azul",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-tejida-verde-claro-30",
+  "nombre": "Bandolera tejida verde claro",
+  "precio": 30,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-amarilla-40",
+  "nombre": "Bandolera amarilla",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-floral-con-crema-40",
+  "nombre": "Cartera floral con crema",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-cafe-acolchada-80",
+  "nombre": "Cartera café acolchada",
+  "precio": 80,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-cafe-oscuro-40",
+  "nombre": "Bandolera café oscuro",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "porta-celular-beige-con-monedero-40",
+  "nombre": "Porta celular beige con monedero",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-gris-azulado-40",
+  "nombre": "Bandolera gris azulado",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-marc-jacobs-gris-acolchada-1300",
+  "nombre": "Cartera Marc Jacobs gris acolchada",
+  "precio": 1300,
+  "marca": "Marc Jacobs",
+  "descripcion": "Cuero.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-cafe-de-hombro-150",
+  "nombre": "Cartera café de hombro",
+  "precio": 150,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-aldo-nude-con-cadena-160",
+  "nombre": "Cartera Aldo nude con cadena",
+  "precio": 160,
+  "marca": "Aldo",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-verde-blanco-y-rojo-30",
+  "nombre": "Cartera verde, blanco y rojo",
+  "precio": 30,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-negra-de-charol-con-tachas-40",
+  "nombre": "Cartera negra de charol con tachas",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "rinonera-tornasol-40",
+  "nombre": "Riñonera tornasol",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "Riñonera, bananero.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "neceser-unisex-bordo-40",
+  "nombre": "Neceser unisex bordó",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "Neceser unisex.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-cafe-estampada-tipo-domo-150",
+  "nombre": "Cartera café estampada tipo domo",
+  "precio": 150,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-redonda-de-peluche-bordo-40",
+  "nombre": "Cartera redonda de peluche bordó",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "sobre-negro-de-charol-fruncido-40",
+  "nombre": "Sobre negro de charol fruncido",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-negra-con-rosas-bordadas-40",
+  "nombre": "Bandolera negra con rosas bordadas",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-marc-jacobs-de-cuero-negra-390",
+  "nombre": "Bandolera Marc Jacobs de cuero negra",
+  "precio": 390,
+  "marca": "Marc Jacobs",
+  "descripcion": "Cuero.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-multicolor-pastel-200",
+  "nombre": "Cartera multicolor pastel",
+  "precio": 200,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-guess-beige-baguette-130",
+  "nombre": "Cartera Guess beige baguette",
+  "precio": 130,
+  "marca": "Guess",
+  "descripcion": "Tiene un detalle de limpieza. Pídenos fotos por WhatsApp.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-dkny-con-tarjetero-380",
+  "nombre": "Bandolera DKNY con tarjetero",
+  "precio": 380,
+  "marca": "DKNY",
+  "descripcion": "Viene con tarjetero.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-baul-estampada-cafe-350",
+  "nombre": "Cartera baúl estampada café",
+  "precio": 350,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-negro-acolchado-de-cuero-italiano-880",
+  "nombre": "Bolso negro acolchado de cuero italiano",
+  "precio": 880,
+  "marca": "",
+  "descripcion": "Cuero italiano.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "tote-negro-de-cuero-acolchado-con-cadena-980",
+  "nombre": "Tote negro de cuero acolchado con cadena",
+  "precio": 980,
+  "marca": "",
+  "descripcion": "Cuero. Tiene un detalle. Pídenos fotos por WhatsApp.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "tote-guess-negro-y-rojo-450",
+  "nombre": "Tote Guess negro y rojo",
+  "precio": 450,
+  "marca": "Guess",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-fossil-de-cuero-bordo-780",
+  "nombre": "Cartera Fossil de cuero bordó",
+  "precio": 780,
+  "marca": "Fossil",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-dooney-y-bourke-cafe-1200",
+  "nombre": "Cartera Dooney & Bourke café",
+  "precio": 1200,
+  "marca": "Dooney & Bourke",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-coach-negra-con-tiro-1200",
+  "nombre": "Cartera Coach negra con tiro",
+  "precio": 1200,
+  "marca": "Coach",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-color-topo-con-cadena-dorada-150",
+  "nombre": "Cartera color topo con cadena dorada",
+  "precio": 150,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-tommy-hilfiger-cafe-150",
+  "nombre": "Bandolera Tommy Hilfiger café",
+  "precio": 150,
+  "marca": "Tommy Hilfiger",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "mochila-coach-de-cuero-mostaza-650",
+  "nombre": "Mochila Coach de cuero mostaza",
+  "precio": 650,
+  "marca": "Coach",
+  "descripcion": "Cuero. Tamaño carta.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-nautica-crema-y-cafe-380",
+  "nombre": "Bandolera Nautica crema y café",
+  "precio": 380,
+  "marca": "Nautica",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-terracota-40",
+  "nombre": "Bandolera terracota",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "Gamuza y sintético.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "sobre-de-mano-estampado-cafe-80",
+  "nombre": "Sobre de mano estampado café",
+  "precio": 80,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "porta-celular-bordo-floral-40",
+  "nombre": "Porta celular bordó floral",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ }
+]
