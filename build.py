@@ -106,6 +106,7 @@ def pagina(titulo, desc, url, og_img, cuerpo, prof="", cabecera=None):
     if cabecera is None:
         cabecera = (f'<a class="barra" href="{prof or "./"}"><img src="{prof}assets/logo.png" alt="" width="46" height="46">'
                     f'<span>{e(NOMBRE)}</span></a>')
+    og_w, og_h = (1200, 630) if og_img.endswith("portada-wa.jpg") else (800, 800)
     return f"""<!DOCTYPE html>
 <html lang="es-BO">
 <head>
@@ -120,6 +121,8 @@ def pagina(titulo, desc, url, og_img, cuerpo, prof="", cabecera=None):
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{e(url)}">
 <meta property="og:image" content="{e(og_img)}">
+<meta property="og:image:width" content="{og_w}">
+<meta property="og:image:height" content="{og_h}">
 <meta property="og:locale" content="es_BO">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f7a8c4">
@@ -147,7 +150,6 @@ def main():
 
     for carpeta in ("img", "cartera"):
         shutil.rmtree(OUT / carpeta, ignore_errors=True)
-    portada_og(OUT / "img" / "portada.jpg")
 
     tarjetas, urls = [], [f"{BASE_URL}/"]
     destacadas = []
@@ -240,7 +242,7 @@ def main():
     flot = f'<a class="btn float" href="{e(saludo)}" aria-label="Escribir por WhatsApp">{WA_ICON} WhatsApp</a>' if tarjetas else ""
     (OUT / "index.html").write_text(
         pagina(NOMBRE, "Carteras y bolsos desde 40 Bs en Santa Cruz, Bolivia. Piezas únicas. Mira el catálogo y pide por WhatsApp.",
-               f"{BASE_URL}/", f"{BASE_URL}/img/portada.jpg", f"<main>{centro}</main>{flot}", cabecera=cabecera), encoding="utf-8")
+               f"{BASE_URL}/", f"{BASE_URL}/assets/portada-wa.jpg", f"<main>{centro}</main>{flot}", cabecera=cabecera), encoding="utf-8")
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{e(u)}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
