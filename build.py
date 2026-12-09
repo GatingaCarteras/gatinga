@@ -23,7 +23,7 @@ FOTOS = Path(os.environ.get("FOTOS", ROOT / "fotos"))
 OUT = Path(os.environ.get("OUT", ROOT))
 WHATSAPP = "59178422940"
 NOMBRE = "Gatinga Carteras"
-LEMA = "Carteras y bolsos en Santa Cruz, Bolivia"
+LEMA = "Carteras y bolsos · Desde 2022 · Santa Cruz, Bolivia"
 IMG_EXT = {".jpg", ".jpeg", ".png", ".webp"}
 VID_EXT = {".mp4", ".mov", ".webm"}
 
@@ -79,17 +79,16 @@ def guardar_jpg(src, dst, caja, calidad=82, recortar=None):
 
 def portada_og(dst):
     """Imagen de vista previa para el enlace del catálogo completo."""
-    im = Image.new("RGB", (1200, 630), "#fbf6f1")
+    im = Image.new("RGB", (1200, 630), "#ffffff")
+    logo = Image.open(ROOT / "assets" / "logo.png").convert("RGBA").resize((430, 430), Image.LANCZOS)
+    im.paste(logo, (385, 40), logo)
     d = ImageDraw.Draw(im)
-    serif = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
-    sans = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
     try:
-        f1, f2 = ImageFont.truetype(serif, 110), ImageFont.truetype(sans, 44)
+        f2 = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 44)
     except OSError:
-        f1 = f2 = ImageFont.load_default()
-    d.rectangle([0, 0, 1200, 18], fill="#b0325a")
-    d.text((600, 270), "Gatinga Carteras", font=f1, fill="#2a1f1b", anchor="mm")
-    d.text((600, 390), "Carteras y bolsos en Santa Cruz", font=f2, fill="#7a6a62", anchor="mm")
+        f2 = ImageFont.load_default()
+    d.rectangle([0, 0, 1200, 14], fill="#111111")
+    d.text((600, 530), "Carteras y bolsos en Santa Cruz, Bolivia", font=f2, fill="#111111", anchor="mm")
     dst.parent.mkdir(parents=True, exist_ok=True)
     im.save(dst, "JPEG", quality=88)
 
@@ -111,13 +110,15 @@ def pagina(titulo, desc, url, og_img, cuerpo, prof=""):
 <meta property="og:image" content="{e(og_img)}">
 <meta property="og:locale" content="es_BO">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{prof}assets/icon.png">
+<link rel="apple-touch-icon" href="{prof}assets/icon.png">
 <link rel="stylesheet" href="{prof}assets/style.css">
 </head>
 <body>
-<header class="top"><a href="{prof or './'}"><p class="brand">Gatinga <span>Carteras</span></p></a>
+<header class="top"><a href="{prof or './'}"><img class="logo" src="{prof}assets/logo.png" alt="Gatinga Carteras" width="120" height="120"></a>
 <p class="tag">{e(LEMA)}</p></header>
 {cuerpo}
-<footer>{e(NOMBRE)} · Santa Cruz de la Sierra · WhatsApp 78422940 · Envíos y delivery</footer>
+<footer>{e(NOMBRE)} · Santa Cruz de la Sierra (Radial 26) · WhatsApp 78422940 · Envíos y delivery<br><a href="https://www.instagram.com/gatingacarteras/">Instagram @gatingacarteras</a></footer>
 </body>
 </html>
 """
