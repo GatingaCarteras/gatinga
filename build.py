@@ -35,9 +35,8 @@ FILTROS = """<div class="filters">
 <input id="q" type="search" placeholder="Busca por marca, color o estilo" aria-label="Buscar carteras">
 <div class="chips" id="chips">
 <button data-min="0" data-max="999999" class="on">Todas</button>
+<button data-min="0" data-max="299">Desde 40 Bs</button>
 <button data-min="300" data-max="999999">Especiales</button>
-<button data-min="51" data-max="299">De 51 a 299 Bs</button>
-<button data-min="0" data-max="50">Económicas, hasta 50 Bs</button>
 </div>
 <div class="chips" id="marcas">__MARCAS__</div>
 <p class="count" id="count"></p></div>"""
@@ -84,7 +83,7 @@ def guardar_jpg(src, dst, caja, calidad=82, recortar=None):
 
 def portada_og(dst):
     """Imagen de vista previa para el enlace del catálogo completo."""
-    im = Image.new("RGB", (1200, 630), "#ffffff")
+    im = Image.new("RGB", (1200, 630), "#f7a8c4")
     logo = Image.open(ROOT / "assets" / "logo.png").convert("RGBA").resize((430, 430), Image.LANCZOS)
     im.paste(logo, (385, 40), logo)
     d = ImageDraw.Draw(im)
@@ -92,8 +91,8 @@ def portada_og(dst):
         f2 = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 44)
     except OSError:
         f2 = ImageFont.load_default()
-    d.rectangle([0, 0, 1200, 14], fill="#111111")
-    d.text((600, 530), "Carteras y bolsos en Santa Cruz, Bolivia", font=f2, fill="#111111", anchor="mm")
+    d.rectangle([0, 0, 1200, 14], fill="#000000")
+    d.text((600, 530), "Carteras desde 40 Bs en Santa Cruz", font=f2, fill="#000000", anchor="mm")
     dst.parent.mkdir(parents=True, exist_ok=True)
     im.save(dst, "JPEG", quality=88)
 
@@ -123,7 +122,7 @@ def pagina(titulo, desc, url, og_img, cuerpo, prof="", cabecera=None):
 <meta property="og:image" content="{e(og_img)}">
 <meta property="og:locale" content="es_BO">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#5a0f2e">
+<meta name="theme-color" content="#f7a8c4">
 <link rel="icon" href="{prof}assets/icon.png">
 <link rel="apple-touch-icon" href="{prof}assets/icon.png">
 {FUENTES}
@@ -229,8 +228,8 @@ def main():
         arcos = "".join(f'<a href="cartera/{sl}/"><img src="img/{sl}/mini.jpg" alt="{e(nm)}" width="600" height="750"></a>'
                         for _, sl, nm in destacadas)
         cabecera = (f'<header class="hero"><img class="sello" src="assets/logo.png" alt="{e(NOMBRE)}" width="104" height="104">'
-                    f'<h1>Tu próxima cartera ya está en Santa Cruz</h1>'
-                    f'<p>{e(lista)} y muchas más. Cada una es pieza única: la que te gusta hoy, mañana puede ser de otra.</p>'
+                    f'<h1><b>Desde 40 Bs</b>tu próxima cartera ya está en Santa Cruz</h1>'
+                    f'<p>También {e(lista)}. Cada una es pieza única: la que te gusta hoy, mañana puede ser de otra.</p>'
                     f'<a class="ir" href="#catalogo">Ver las {len(tarjetas)} carteras</a>'
                     f'<div class="arcos">{arcos}</div></header><div class="tras-hero"></div>')
     else:
@@ -240,7 +239,7 @@ def main():
         cabecera = None
     flot = f'<a class="btn float" href="{e(saludo)}" aria-label="Escribir por WhatsApp">{WA_ICON} WhatsApp</a>' if tarjetas else ""
     (OUT / "index.html").write_text(
-        pagina(NOMBRE, "Carteras y bolsos en Santa Cruz, Bolivia. Piezas únicas. Mira el catálogo y pide por WhatsApp.",
+        pagina(NOMBRE, "Carteras y bolsos desde 40 Bs en Santa Cruz, Bolivia. Piezas únicas. Mira el catálogo y pide por WhatsApp.",
                f"{BASE_URL}/", f"{BASE_URL}/img/portada.jpg", f"<main>{centro}</main>{flot}", cabecera=cabecera), encoding="utf-8")
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

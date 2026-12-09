@@ -1,4 +1,4 @@
-:root{--vino:#5a0f2e;--vino2:#7a1c42;--rosa:#fbe9ec;--rosa2:#f2c6d0;--oro:#c9a35c;--tinta:#2b0f1a;--suave:#7d5a66;--blanco:#fffafb;--wa:#1fa855;
+:root{--vino:#000;--vino2:#d81b6a;--rosa:#fff;--rosa2:#f9c9da;--oro:#f06a9b;--tinta:#000;--suave:#5c5c5c;--blanco:#fff;--fuerte:#f7a8c4;--wa:#1fa855;
 --display:"Bodoni Moda",Didot,"Bodoni MT",Georgia,serif;--texto:Jost,"Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -8,15 +8,16 @@ a{color:inherit}
 :focus-visible{outline:2px solid var(--oro);outline-offset:3px}
 
 /* Portada */
-.hero{background:var(--vino);color:var(--blanco);text-align:center;padding:1.6rem 1.2rem 0;position:relative}
-.sello{width:104px;height:104px;border-radius:50%;display:block;margin:0 auto;box-shadow:0 0 0 2px var(--vino),0 0 0 3px var(--oro)}
-.hero h1{font-family:var(--display);font-weight:500;font-style:italic;font-size:clamp(2.1rem,8.5vw,4rem);line-height:1.05;margin:1.3rem auto .8rem;max-width:14ch;letter-spacing:-.01em}
-.hero p{max-width:30rem;margin:0 auto;color:#f3d9df;font-size:1.05rem}
-.hero .ir{display:inline-block;margin:1.3rem 0 0;padding:.8rem 1.6rem;border:1px solid var(--oro);border-radius:99px;color:var(--blanco);text-decoration:none;font-weight:500;letter-spacing:.02em}
-.hero .ir:hover{background:var(--oro);color:var(--tinta)}
+.hero{background:var(--fuerte);color:#000;text-align:center;padding:1.6rem 1.2rem 0;position:relative}
+.sello{width:104px;height:104px;border-radius:50%;display:block;margin:0 auto;box-shadow:0 0 0 3px #fff,0 0 0 5px #000}
+.hero h1 b{display:block;font-style:normal;font-weight:600;font-size:1.35em;letter-spacing:-.02em}
+.hero h1{font-family:var(--display);font-weight:500;font-style:italic;font-size:clamp(2.1rem,8.5vw,4rem);line-height:1.05;margin:1.3rem auto .8rem;max-width:16ch;letter-spacing:-.01em}
+.hero p{max-width:30rem;margin:0 auto;color:#000;font-size:1.08rem}
+.hero .ir{display:inline-block;margin:1.3rem 0 0;padding:.85rem 1.7rem;background:#000;border-radius:99px;color:#fff;text-decoration:none;font-weight:500;letter-spacing:.02em}
+.hero .ir:hover{background:#fff;color:#000}
 .arcos{display:flex;justify-content:center;gap:.7rem;margin:2rem auto 0;max-width:46rem;transform:translateY(2.2rem)}
 .arcos a{flex:1 1 0;max-width:13rem;text-decoration:none;color:var(--tinta);display:block}
-.arcos img{width:100%;height:auto;aspect-ratio:3/4.4;object-fit:cover;display:block;border-radius:999px 999px 6px 6px;border:3px solid var(--blanco);box-shadow:0 14px 30px rgba(43,15,26,.35);background:var(--rosa2)}
+.arcos img{width:100%;height:auto;aspect-ratio:3/4.4;object-fit:cover;display:block;border-radius:999px 999px 6px 6px;border:3px solid var(--blanco);box-shadow:0 14px 30px rgba(0,0,0,.25);background:var(--rosa2)}
 .arcos a:nth-child(2){transform:translateY(-1.1rem)}
 .tras-hero{height:3.6rem}
 
@@ -31,11 +32,11 @@ main{max-width:1120px;margin:0 auto;padding:1.2rem 1rem 5rem}
 
 /* Filtros */
 .filters{max-width:46rem;margin:0 auto 1.2rem}
-.filters input{width:100%;padding:.85rem 1.2rem;border:1px solid var(--rosa2);border-radius:99px;font:inherit;background:var(--blanco);color:var(--tinta)}
-.filters input::placeholder{color:#b594a0}
+.filters input{width:100%;padding:.85rem 1.2rem;border:1.5px solid #000;border-radius:99px;font:inherit;background:var(--blanco);color:var(--tinta)}
+.filters input::placeholder{color:#9a8a90}
 .chips{display:flex;gap:.45rem;overflow-x:auto;padding:.7rem 0 .15rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .chips::-webkit-scrollbar{display:none}
-.chips button{flex:0 0 auto;border:1px solid var(--rosa2);background:var(--blanco);color:var(--tinta);border-radius:99px;padding:.45rem 1rem;font:inherit;font-size:.93rem;cursor:pointer}
+.chips button{flex:0 0 auto;border:1px solid var(--rosa2);background:#fdeaf1;color:var(--tinta);border-radius:99px;padding:.45rem 1rem;font:inherit;font-size:.93rem;cursor:pointer}
 .chips button.on{background:var(--vino);color:var(--blanco);border-color:var(--vino)}
 #marcas button{font-family:var(--display);font-style:italic;font-size:1rem;background:transparent;border-color:transparent;border-bottom:1px solid var(--oro);border-radius:0;padding:.2rem .15rem;margin-right:.7rem}
 #marcas button.on{background:transparent;color:var(--vino2);border-bottom:2px solid var(--vino);font-weight:600}
@@ -54,30 +55,30 @@ main{max-width:1120px;margin:0 auto;padding:1.2rem 1rem 5rem}
 .price{font-family:var(--display);font-weight:600;font-size:1.15rem;margin:.1rem 0 0;color:var(--tinta)}
 .card.sold img{filter:grayscale(1);opacity:.55}
 
-.empty{text-align:center;background:var(--blanco);border-radius:10px;padding:2.2rem 1.2rem;max-width:32rem;margin:1.5rem auto}
+.empty{text-align:center;background:#fdeaf1;border-radius:10px;padding:2.2rem 1.2rem;max-width:32rem;margin:1.5rem auto}
 
 /* Botones */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:var(--wa);color:#fff;text-decoration:none;font-weight:600;padding:.95rem 1.4rem;border-radius:99px;font-size:1.03rem}
 .btn svg{width:1.3em;height:1.3em;fill:#fff}
 .btn.ghost{background:transparent;color:var(--vino);border:1px solid var(--vino);font-weight:500}
-.float{position:fixed;right:1rem;bottom:1rem;box-shadow:0 8px 22px rgba(43,15,26,.3);z-index:5}
+.float{position:fixed;right:1rem;bottom:1rem;box-shadow:0 8px 22px rgba(0,0,0,.25);z-index:5}
 
 /* Página de cada cartera */
 .detail{display:grid;gap:1.2rem}
 @media(min-width:800px){.detail{grid-template-columns:1.05fr 1fr;gap:2.6rem;align-items:start;padding-top:1rem}}
 .gallery{display:flex;gap:.6rem;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
-.gallery img,.gallery video{flex:0 0 100%;width:100%;max-height:80vh;object-fit:contain;scroll-snap-align:center;border-radius:8px;background:var(--rosa2)}
+.gallery img,.gallery video{flex:0 0 100%;width:100%;max-height:80vh;object-fit:contain;scroll-snap-align:center;border-radius:8px;background:#fdeaf1}
 .hint{font-size:.82rem;color:var(--suave);text-align:center;margin:.4rem 0 0}
 .detail .marca{font-family:var(--display);font-style:italic;font-size:1.25rem;color:var(--vino2);margin:0}
 .detail h1{font-family:var(--display);font-weight:500;font-size:clamp(1.7rem,5.5vw,2.4rem);line-height:1.1;margin:.1rem 0 .3rem}
-.detail .price{font-size:1.9rem;color:var(--vino)}
+.detail .price{font-size:1.9rem;color:#000}
 .detail .desc{color:var(--suave);margin:.7rem 0 1.3rem;white-space:pre-line}
 .actions{display:flex;flex-direction:column;gap:.6rem}
 .actions .btn{width:100%}
 .note{font-size:.9rem;color:var(--suave);margin-top:1rem}
-.soldbox{background:var(--blanco);border-left:3px solid var(--oro);padding:.9rem 1rem;margin:.8rem 0 1.2rem}
+.soldbox{background:#fdeaf1;border-left:3px solid var(--oro);padding:.9rem 1rem;margin:.8rem 0 1.2rem}
 
-footer{background:var(--vino);color:#f3d9df;text-align:center;font-size:.92rem;padding:2rem 1rem 5.5rem}
+footer{background:#000;color:#f9c9da;text-align:center;font-size:.92rem;padding:2rem 1rem 5.5rem}
 footer .firma{font-family:var(--display);font-style:italic;font-size:1.5rem;color:var(--blanco);margin:0 0 .4rem}
 footer p{margin:.15rem 0}
 footer a{color:var(--blanco)}
