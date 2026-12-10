@@ -93,7 +93,7 @@
   "precio": 1800,
   "marca": "Coach",
   "descripcion": "Color chocolate claro.",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "cartera-coach-negra-con-tiro-largo-950",
@@ -1165,7 +1165,7 @@
   "precio": 130,
   "marca": "",
   "descripcion": "Doble función.",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "bolso-color-topo-y-negro-140",

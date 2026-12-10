@@ -1,7 +1,7 @@
 :root{--vino:#000;--vino2:#d81b6a;--rosa:#fff;--rosa2:#f9c9da;--oro:#f06a9b;--tinta:#000;--suave:#5c5c5c;--blanco:#fff;--fuerte:#f7a8c4;--wa:#1fa855;
 --display:"Bodoni Moda",Didot,"Bodoni MT",Georgia,serif;--texto:Jost,"Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;color-scheme:only light}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;font-family:var(--texto);background:var(--rosa);color:var(--tinta);line-height:1.5;font-size:1rem}
 a{color:inherit}

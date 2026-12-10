@@ -126,6 +126,7 @@ def pagina(titulo, desc, url, og_img, cuerpo, prof="", cabecera=None):
 <meta property="og:locale" content="es_BO">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f7a8c4">
+<meta name="color-scheme" content="only light">
 <link rel="icon" href="{prof}assets/icon.png">
 <link rel="apple-touch-icon" href="{prof}assets/icon.png">
 {FUENTES}
