@@ -22,6 +22,7 @@ DATA = Path(os.environ.get("DATA", ROOT / "data" / "carteras.json"))
 FOTOS = Path(os.environ.get("FOTOS", ROOT / "fotos"))
 OUT = Path(os.environ.get("OUT", ROOT))
 WHATSAPP = "59178422940"
+PIXEL_ID = "1083403408038656"  # Meta Pixel (dataset) de Gatinga
 NOMBRE = "Gatinga Carteras"
 LEMA = "Carteras y bolsos · Desde 2022 · Santa Cruz, Bolivia"
 IMG_EXT = {".jpg", ".jpeg", ".png", ".webp"}
@@ -104,11 +105,28 @@ FUENTES = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel
            '&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">')
 
 
-def pagina(titulo, desc, url, og_img, cuerpo, prof="", cabecera=None):
+def pagina(titulo, desc, url, og_img, cuerpo, prof="", cabecera=None, evento=None):
     if cabecera is None:
         cabecera = (f'<a class="barra" href="{prof or "./"}"><img src="{prof}assets/logo.png" alt="" width="46" height="46">'
                     f'<span>{e(NOMBRE)}</span></a>')
     og_w, og_h = (1200, 630) if og_img.endswith("portada-wa.jpg") else (800, 800)
+    ev = json.dumps(evento or {}, ensure_ascii=False)
+    ver = f"fbq('track','ViewContent',{ev});" if evento else ""
+    pixel = ("<!-- Meta Pixel -->\n<script>\n!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?"
+             "n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';"
+             "n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}"
+             "(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');\n"
+             f"fbq('init','{PIXEL_ID}');fbq('track','PageView');{ver}\n</script>")
+    nopixel = (f'<noscript><img height="1" width="1" style="display:none" alt="" '
+               f'src="https://www.facebook.com/tr?id={PIXEL_ID}&amp;ev=PageView&amp;noscript=1"></noscript>')
+    # Al tocar WhatsApp: evento "Contact" para Meta, y si la visita vino de un anuncio (utm_source en el enlace)
+    # se agrega una línea al mensaje para que Fabiola lo vea.
+    seguimiento = ("<script>\n(function(){var s='';try{var q=new URLSearchParams(location.search);"
+                   "if(q.get('utm_source'))sessionStorage.setItem('gat_src',q.get('utm_source'));"
+                   "s=sessionStorage.getItem('gat_src')||''}catch(e){}\n"
+                   "[].forEach.call(document.querySelectorAll('a[href^=\"https://wa.me/\"]'),function(a){"
+                   "if(s&&a.href.indexOf('text=')>-1)a.href+=encodeURIComponent('\\n(Vengo del anuncio)');"
+                   f"a.addEventListener('click',function(){{if(window.fbq)fbq('track','Contact',{ev})}})}})}})();\n</script>")
     return f"""<!DOCTYPE html>
 <html lang="es-BO">
 <head>
@@ -133,13 +151,16 @@ def pagina(titulo, desc, url, og_img, cuerpo, prof="", cabecera=None):
 <link rel="apple-touch-icon" href="{prof}assets/icon.png">
 {FUENTES}
 <link rel="stylesheet" href="{prof}assets/style.css">
+{pixel}
 </head>
 <body>
+{nopixel}
 {cabecera}
 {cuerpo}
 <footer><p class="firma">{e(NOMBRE)}</p>
 <p>Santa Cruz de la Sierra, Radial 26. Envíos y delivery.</p>
 <p>WhatsApp <a href="https://wa.me/{WHATSAPP}">78422940</a> y en Instagram <a href="https://www.instagram.com/gatingacarteras/">@gatingacarteras</a></p></footer>
+{seguimiento}
 </body>
 </html>
 """
@@ -204,7 +225,11 @@ def main():
 </article></main>"""
         dst = OUT / "cartera" / slug / "index.html"
         dst.parent.mkdir(parents=True, exist_ok=True)
-        dst.write_text(pagina(titulo, desc, url, f"{BASE_URL}/img/{slug}/og.jpg", cuerpo, "../../"), encoding="utf-8")
+        evento = None
+        if not vendida and isinstance(b.get("precio"), (int, float)):
+            evento = {"content_ids": [slug], "content_type": "product", "content_name": nombre,
+                      "value": b["precio"], "currency": "BOB"}
+        dst.write_text(pagina(titulo, desc, url, f"{BASE_URL}/img/{slug}/og.jpg", cuerpo, "../../", evento=evento), encoding="utf-8")
 
         if not vendida:
             pnum = b.get("precio") if isinstance(b.get("precio"), (int, float)) else 0

@@ -22,8 +22,14 @@
 <link rel="apple-touch-icon" href="assets/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;1,6..96,500;1,6..96,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1083403408038656');fbq('track','PageView');
+</script>
 </head>
 <body>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1083403408038656&amp;ev=PageView&amp;noscript=1"></noscript>
 <header class="hero"><img class="sello" src="assets/logo.png" alt="Gatinga Carteras" width="104" height="104"><h1><b>Desde 40 Bs</b>tu próxima cartera ya está en Santa Cruz</h1><p>También Coach, Michael Kors, Marc Jacobs y Tommy Hilfiger. Cada una es pieza única: la que te gusta hoy, mañana puede ser de otra.</p><a class="ir" href="#catalogo">Ver las 202 carteras</a><div class="arcos"><a href="cartera/tote-coach-cafe-con-franja-2500/"><img src="img/tote-coach-cafe-con-franja-2500/mini.jpg" alt="Tote Coach café con franja" width="600" height="750"></a><a href="cartera/tote-marc-jacobs-negro-pequeno-1700/"><img src="img/tote-marc-jacobs-negro-pequeno-1700/mini.jpg" alt="Tote Marc Jacobs negro pequeño" width="600" height="750"></a><a href="cartera/cartera-longchamp-de-cuero-cafe-1500/"><img src="img/cartera-longchamp-de-cuero-cafe-1500/mini.jpg" alt="Cartera Longchamp de cuero café" width="600" height="750"></a></div></header><div class="tras-hero"></div>
 <main><h2 class="titulo" id="catalogo">Elige la tuya</h2><p class="intro">Toca la que te guste y pídela por WhatsApp. Te respondemos al momento.</p><div class="filters">
 <input id="q" type="search" placeholder="Busca por marca, color o estilo" aria-label="Buscar carteras">
@@ -51,5 +57,9 @@ marcas.addEventListener('click',function(ev){var b=ev.target.closest('button');i
 <footer><p class="firma">Gatinga Carteras</p>
 <p>Santa Cruz de la Sierra, Radial 26. Envíos y delivery.</p>
 <p>WhatsApp <a href="https://wa.me/59178422940">78422940</a> y en Instagram <a href="https://www.instagram.com/gatingacarteras/">@gatingacarteras</a></p></footer>
+<script>
+(function(){var s='';try{var q=new URLSearchParams(location.search);if(q.get('utm_source'))sessionStorage.setItem('gat_src',q.get('utm_source'));s=sessionStorage.getItem('gat_src')||''}catch(e){}
+[].forEach.call(document.querySelectorAll('a[href^="https://wa.me/"]'),function(a){if(s&&a.href.indexOf('text=')>-1)a.href+=encodeURIComponent('\n(Vengo del anuncio)');a.addEventListener('click',function(){if(window.fbq)fbq('track','Contact',{})})})})();
+</script>
 </body>
 </html>
