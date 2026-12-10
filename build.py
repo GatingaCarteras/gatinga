@@ -36,10 +36,10 @@ FILTROS = """<div class="filters">
 <input id="q" type="search" placeholder="Busca por marca, color o estilo" aria-label="Buscar carteras">
 <div class="chips" id="chips">
 <button data-min="0" data-max="999999" class="on">Todas</button>
-<button data-min="0" data-max="100">40 a 100 Bs</button>
-<button data-min="101" data-max="500">100 a 500 Bs</button>
-<button data-min="501" data-max="1000">500 a 1000 Bs</button>
-<button data-min="1001" data-max="999999">Especiales</button>
+<button data-min="0" data-max="99">40 a 99 Bs</button>
+<button data-min="100" data-max="499">100 a 499 Bs</button>
+<button data-min="500" data-max="999">500 a 999 Bs</button>
+<button data-min="1000" data-max="999999">Especiales</button>
 </div>
 <div class="chips" id="marcas">__MARCAS__</div>
 <p class="count" id="count"></p></div>"""
