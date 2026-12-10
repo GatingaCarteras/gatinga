@@ -1630,5 +1630,13 @@
   "marca": "",
   "descripcion": "",
   "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-fucsia-con-hebillas-50",
+  "nombre": "Bandolera fucsia con hebillas",
+  "precio": 50,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
  }
 ]
