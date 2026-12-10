@@ -165,7 +165,7 @@
   "precio": 40,
   "marca": "",
   "descripcion": "",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "sobre-de-mano-con-lunares-40",
@@ -277,7 +277,7 @@
   "precio": 130,
   "marca": "Simply Vera Vera Wang",
   "descripcion": "",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "tote-marc-jacobs-negro-pequeno-1700",
@@ -357,7 +357,7 @@
   "precio": 40,
   "marca": "",
   "descripcion": "",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "bandolera-beige-40",
@@ -525,7 +525,7 @@
   "precio": 50,
   "marca": "H&M",
   "descripcion": "",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "bandolera-michael-kors-gris-280",
@@ -557,7 +557,7 @@
   "precio": 150,
   "marca": "",
   "descripcion": "",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "tote-anne-klein-animal-print-150",
