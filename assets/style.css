@@ -16,6 +16,8 @@ a{color:inherit}
 .hero p.confianza{display:inline-flex;align-items:center;gap:.75rem;text-align:left;background:#fff;border:2px solid #000;border-radius:99px;padding:.5rem 1.3rem .5rem 1rem;margin:.2rem auto 1rem;box-shadow:4px 4px 0 #000;transform:rotate(-1.5deg);max-width:none}
 .hero p.confianza b{font-family:var(--texto);font-weight:700;font-size:2rem;line-height:1;color:var(--vino2);letter-spacing:-.02em}
 .hero p.confianza span{font-weight:600;font-size:1.05rem;line-height:1.15}
+.hero p.confianza .est{display:flex;gap:2px;margin-bottom:3px}
+.hero p.confianza .est svg{fill:#f5b301}
 .hero p.confianza small{display:block;font-weight:400;font-size:.8rem}
 .hero .ir{display:inline-block;margin:1.3rem 0 0;padding:.85rem 1.7rem;background:#000;border-radius:99px;color:#fff;text-decoration:none;font-weight:500;letter-spacing:.02em}
 .hero .ir:hover{background:#fff;color:#000}

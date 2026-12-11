@@ -260,7 +260,7 @@ def main():
                         for _, sl, nm in destacadas)
         cabecera = (f'<header class="hero"><img class="sello" src="assets/logo.png" alt="{e(NOMBRE)}" width="104" height="104">'
                     f'<h1><b>Desde 40 Bs</b>tu próxima cartera ya está en Santa Cruz</h1>'
-                    f'<p class="confianza"><b>+9.000</b><span>clientas felices<small>con Gatinga desde 2022</small></span></p>'
+                    f'<p class="confianza"><b>+9.000</b><span><i class="est"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></i>clientas felices<small>con Gatinga desde 2022</small></span></p>'
                     f'<p>También {e(lista)}. Cada una es pieza única: la que te gusta hoy, mañana puede ser de otra.</p>'
                     f'<a class="ir" href="#catalogo">Ver las {len(tarjetas)} carteras</a>'
                     f'<div class="arcos">{arcos}</div></header><div class="tras-hero"></div>')
