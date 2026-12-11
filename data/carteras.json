@@ -293,7 +293,7 @@
   "precio": 150,
   "marca": "",
   "descripcion": "",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "cartera-aldo-blanca-780",
@@ -941,7 +941,7 @@
   "precio": 120,
   "marca": "Aigner",
   "descripcion": "",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "cartera-fucsia-con-cafe-30",
@@ -1093,7 +1093,7 @@
   "precio": 180,
   "marca": "DKNY",
   "descripcion": "",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "cartera-b-makowsky-crema-y-negro-100",
@@ -1301,7 +1301,7 @@
   "precio": 80,
   "marca": "",
   "descripcion": "",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "bandolera-negra-con-flor-30",
