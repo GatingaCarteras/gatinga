@@ -158,6 +158,7 @@ def pagina(titulo, desc, url, og_img, cuerpo, prof="", cabecera=None, evento=Non
 {cabecera}
 {cuerpo}
 <footer><p class="firma">{e(NOMBRE)}</p>
+<p>Más de 9.000 clientas felices desde 2022.</p>
 <p>Santa Cruz de la Sierra, Radial 26. Envíos y delivery.</p>
 <p>WhatsApp <a href="https://wa.me/{WHATSAPP}">78422940</a> y en Instagram <a href="https://www.instagram.com/gatingacarteras/">@gatingacarteras</a></p></footer>
 {seguimiento}
@@ -259,6 +260,7 @@ def main():
                         for _, sl, nm in destacadas)
         cabecera = (f'<header class="hero"><img class="sello" src="assets/logo.png" alt="{e(NOMBRE)}" width="104" height="104">'
                     f'<h1><b>Desde 40 Bs</b>tu próxima cartera ya está en Santa Cruz</h1>'
+                    f'<p class="confianza">Más de 9.000 clientas felices desde 2022</p>'
                     f'<p>También {e(lista)}. Cada una es pieza única: la que te gusta hoy, mañana puede ser de otra.</p>'
                     f'<a class="ir" href="#catalogo">Ver las {len(tarjetas)} carteras</a>'
                     f'<div class="arcos">{arcos}</div></header><div class="tras-hero"></div>')
