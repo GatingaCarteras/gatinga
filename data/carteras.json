@@ -1638,5 +1638,61 @@
   "marca": "",
   "descripcion": "",
   "estado": "vendida"
+ },
+ {
+  "slug": "cartera-de-fiesta-color-champan-con-cadena-160",
+  "nombre": "Cartera de fiesta color champán con cadena",
+  "precio": 160,
+  "marca": "",
+  "descripcion": "Cartera de fiesta. Entra el celular.",
+  "estado": "vendida"
+ },
+ {
+  "slug": "cartera-de-fiesta-dorada-plisada-160",
+  "nombre": "Cartera de fiesta dorada plisada",
+  "precio": 160,
+  "marca": "",
+  "descripcion": "Cartera de fiesta. Entra el celular.",
+  "estado": "vendida"
+ },
+ {
+  "slug": "cartera-coach-baguette-cafe-estampada-550",
+  "nombre": "Cartera Coach baguette café estampada",
+  "precio": 550,
+  "marca": "Coach",
+  "descripcion": "",
+  "estado": "vendida"
+ },
+ {
+  "slug": "cartera-coach-baguette-beige-con-estampado-de-serpiente-550",
+  "nombre": "Cartera Coach baguette beige con estampado de serpiente",
+  "precio": 550,
+  "marca": "Coach",
+  "descripcion": "",
+  "estado": "vendida"
+ },
+ {
+  "slug": "bandolera-kate-spade-negra-con-correa-a-rayas-550",
+  "nombre": "Bandolera Kate Spade negra con correa a rayas",
+  "precio": 550,
+  "marca": "Kate Spade",
+  "descripcion": "",
+  "estado": "vendida"
+ },
+ {
+  "slug": "cartera-kate-spade-cafe-con-hebillas-550",
+  "nombre": "Cartera Kate Spade café con hebillas",
+  "precio": 550,
+  "marca": "Kate Spade",
+  "descripcion": "Cuero.",
+  "estado": "vendida"
+ },
+ {
+  "slug": "mochila-fossil-de-cuero-negra-550",
+  "nombre": "Mochila Fossil de cuero negra",
+  "precio": 550,
+  "marca": "Fossil",
+  "descripcion": "Cuero. Tamaño agenda.",
+  "estado": "vendida"
  }
 ]
