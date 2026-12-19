@@ -117,7 +117,7 @@
   "precio": 950,
   "marca": "Tory Burch",
   "descripcion": "",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "tote-coach-negro-con-cadena-1300",
@@ -309,7 +309,7 @@
   "precio": 130,
   "marca": "",
   "descripcion": "",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "cartera-aldo-cafe-estampada-780",
@@ -669,7 +669,7 @@
   "precio": 40,
   "marca": "",
   "descripcion": "Color chocolate.",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "bolso-naranja-calado-40",
@@ -741,7 +741,7 @@
   "precio": 40,
   "marca": "",
   "descripcion": "",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "bolso-negro-con-pata-de-gallo-40",
@@ -773,7 +773,7 @@
   "precio": 70,
   "marca": "",
   "descripcion": "",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "cartera-strada-negra-con-cadena-100",
@@ -797,7 +797,7 @@
   "precio": 40,
   "marca": "",
   "descripcion": "Azul marino.",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "bandolera-negra-rectangular-70",
@@ -917,7 +917,7 @@
   "precio": 850,
   "marca": "Michael Kors",
   "descripcion": "",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "cartera-cafe-bordada-40",
@@ -1381,7 +1381,7 @@
   "precio": 40,
   "marca": "",
   "descripcion": "",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "porta-celular-beige-con-monedero-40",
@@ -1533,7 +1533,7 @@
   "precio": 880,
   "marca": "",
   "descripcion": "Cuero italiano.",
-  "estado": "disponible"
+  "estado": "vendida"
  },
  {
   "slug": "tote-negro-de-cuero-acolchado-con-cadena-980",
@@ -1694,5 +1694,197 @@
   "marca": "Fossil",
   "descripcion": "Cuero. Tamaño agenda.",
   "estado": "vendida"
+ },
+ {
+  "slug": "cartera-de-fiesta-plateada-brillante-con-asa-160",
+  "nombre": "Cartera de fiesta plateada brillante con asa",
+  "precio": 160,
+  "marca": "",
+  "descripcion": "Cartera de fiesta. Entra el celular.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-de-fiesta-roja-plisada-con-cadena-170",
+  "nombre": "Cartera de fiesta roja plisada con cadena",
+  "precio": 170,
+  "marca": "",
+  "descripcion": "Cartera de fiesta. Entra el celular.",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-dorado-metalizado-pequeno-40",
+  "nombre": "Bolso dorado metalizado pequeño",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-plateada-con-cadena-y-broche-50",
+  "nombre": "Cartera plateada con cadena y broche",
+  "precio": 50,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-steve-madden-gris-topo-280",
+  "nombre": "Bolso Steve Madden gris topo",
+  "precio": 280,
+  "marca": "Steve Madden",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-steve-madden-negra-con-cadena-280",
+  "nombre": "Bandolera Steve Madden negra con cadena",
+  "precio": 280,
+  "marca": "Steve Madden",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-guess-blanca-con-cadena-320",
+  "nombre": "Cartera Guess blanca con cadena",
+  "precio": 320,
+  "marca": "Guess",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-liz-claiborne-beige-con-textura-de-serpiente-100",
+  "nombre": "Cartera Liz Claiborne beige con textura de serpiente",
+  "precio": 100,
+  "marca": "Liz Claiborne",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-zara-blanca-y-negra-80",
+  "nombre": "Bandolera Zara blanca y negra",
+  "precio": 80,
+  "marca": "Zara",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-negra-acolchada-tipo-baul-80",
+  "nombre": "Cartera negra acolchada tipo baúl",
+  "precio": 80,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "mochila-juicy-couture-negra-120",
+  "nombre": "Mochila Juicy Couture negra",
+  "precio": 120,
+  "marca": "Juicy Couture",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-negro-de-hombro-con-hebillas-40",
+  "nombre": "Bolso negro de hombro con hebillas",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-beige-con-detalles-cafe-40",
+  "nombre": "Bolso beige con detalles café",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-beige-de-charol-con-textura-croco-50",
+  "nombre": "Bolso beige de charol con textura croco",
+  "precio": 50,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-mostaza-con-asas-de-carey-50",
+  "nombre": "Bolso mostaza con asas de carey",
+  "precio": 50,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-gris-de-hombro-con-bolsillos-40",
+  "nombre": "Bolso gris de hombro con bolsillos",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bolso-chaps-tejido-con-detalles-cafe-40",
+  "nombre": "Bolso Chaps tejido con detalles café",
+  "precio": 40,
+  "marca": "Chaps",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "bandolera-negra-con-asa-trenzada-40",
+  "nombre": "Bandolera negra con asa trenzada",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-blanca-nacarada-con-tiro-largo-50",
+  "nombre": "Cartera blanca nacarada con tiro largo",
+  "precio": 50,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-crema-con-cadena-50",
+  "nombre": "Cartera crema con cadena",
+  "precio": 50,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "sobre-tornasol-con-cadena-40",
+  "nombre": "Sobre tornasol con cadena",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-negra-y-azul-tipo-baul-40",
+  "nombre": "Cartera negra y azul tipo baúl",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "sobre-negro-con-tachas-y-cadena-40",
+  "nombre": "Sobre negro con tachas y cadena",
+  "precio": 40,
+  "marca": "",
+  "descripcion": "",
+  "estado": "disponible"
+ },
+ {
+  "slug": "cartera-kate-spade-baguette-a-rayas-naranja-y-fucsia-50",
+  "nombre": "Cartera Kate Spade baguette a rayas naranja y fucsia",
+  "precio": 50,
+  "marca": "Kate Spade",
+  "descripcion": "Baguette.",
+  "estado": "disponible"
  }
 ]
