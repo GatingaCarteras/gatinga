@@ -35,6 +35,7 @@ WA_ICON = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6
 FILTROS = """<div class="filters">
 <input id="q" type="search" placeholder="Busca por marca, color o estilo" aria-label="Buscar carteras">
 <div class="chips" id="chips">
+<button data-min="0" data-max="999999" data-new="1" class="nuevas" id="nuevas" hidden>✨ Nuevas</button>
 <button data-min="0" data-max="999999" class="on">Todas</button>
 <button data-min="0" data-max="99">40 a 99 Bs</button>
 <button data-min="100" data-max="499">100 a 499 Bs</button>
@@ -46,14 +47,15 @@ FILTROS = """<div class="filters">
 
 SCRIPT = r"""<script>
 (function(){var q=document.getElementById('q'),chips=document.getElementById('chips'),marcas=document.getElementById('marcas'),
-cards=[].slice.call(document.querySelectorAll('#grid .card')),min=0,max=999999,marca='',
+cards=[].slice.call(document.querySelectorAll('#grid .card')),min=0,max=999999,marca='',soloN=false,nn=0,bn=document.getElementById('nuevas'),
 n=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')};
-cards.forEach(function(c){c._t=n(c.dataset.t);c._p=+c.dataset.p;c._m=c.dataset.m});
-function go(){var t=n(q.value).split(/\s+/).filter(Boolean),k=0;cards.forEach(function(c){var ok=c._p>=min&&c._p<=max&&(!marca||c._m==marca)&&t.every(function(w){return c._t.indexOf(w)>-1});c.hidden=!ok;if(ok)k++});
+cards.forEach(function(c){c._t=n(c.dataset.t);c._p=+c.dataset.p;c._m=c.dataset.m;var a=c.dataset.a,d=a?Date.now()-Date.parse(a+'T00:00:00-04:00'):-1;c._n=d>=0&&d<7*864e5;if(c._n){nn++;c.classList.add('nueva')}});
+if(nn){bn.hidden=false;bn.textContent='✨ Nuevas ('+nn+')'}
+function go(){var t=n(q.value).split(/\s+/).filter(Boolean),k=0;cards.forEach(function(c){var ok=c._p>=min&&c._p<=max&&(!soloN||c._n)&&(!marca||c._m==marca)&&t.every(function(w){return c._t.indexOf(w)>-1});c.hidden=!ok;if(ok)k++});
 document.getElementById('count').textContent=k+(k==1?' cartera':' carteras');document.getElementById('nada').hidden=k>0}
 q.addEventListener('input',go);
 chips.addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;
-[].forEach.call(chips.children,function(x){x.classList.remove('on')});b.classList.add('on');min=+b.dataset.min;max=+b.dataset.max;go()});
+[].forEach.call(chips.children,function(x){x.classList.remove('on')});b.classList.add('on');min=+b.dataset.min;max=+b.dataset.max;soloN=b.dataset.new==='1';go()});
 marcas.addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;var ya=b.classList.contains('on');
 [].forEach.call(marcas.children,function(x){x.classList.remove('on')});marca=ya?'':b.dataset.m;if(!ya)b.classList.add('on');go()});go()})();
 </script>""".replace("\\\\", "\\")
@@ -241,7 +243,9 @@ def main():
                 if m not in [d[0] for d in destacadas] and len(destacadas) < 3:
                     destacadas.append((m, slug, nombre))
             pm = f'<p class="marca">{e(m)}</p>' if m else ""
-            tarjetas.append(f'<a class="card" data-p="{pnum:g}" data-m="{e(m)}" data-t="{busca}" href="cartera/{slug}/">'
+            ag = b.get("agregada") or ""
+            da = f' data-a="{e(ag)}"' if ag else ""
+            tarjetas.append(f'<a class="card" data-p="{pnum:g}" data-m="{e(m)}" data-t="{busca}"{da} href="cartera/{slug}/">'
                             f'<img src="img/{slug}/mini.jpg" alt="{e(nombre)}" loading="lazy" width="600" height="750">'
                             f'<div class="info">{pm}<p class="name">{e(nombre)}</p>'
                             f'<p class="price">{e(precio)}</p></div></a>')

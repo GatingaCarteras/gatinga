@@ -5,7 +5,9 @@ https://gatingacarteras.github.io/gatinga/. Owner contact: Fish (Heikki). All cu
 Bolivian / Latin American Spanish. Never use em-dashes anywhere.
 
 ## Files
-- `data/carteras.json`: the bags (slug, nombre, precio, marca, descripcion, estado).
+- `data/carteras.json`: the bags (slug, nombre, precio, marca, descripcion, estado, agregada). `agregada` is the date
+  the bag was added (set by `agregar.py`). The catalog shows a "Nuevas" filter and a "Nueva" badge for available bags
+  added in the last 7 days; the browser works this out from the date, so it expires without a rebuild.
 - `fotos/<slug>/1.jpg`: original photo(s). `build.py` regenerates `index.html`, `cartera/`, `img/`, `sitemap.xml`.
 - `agregar.py`: add a new bag or mark one sold. Also records processed Dropbox file ids in
   `data/dropbox_procesados.json`.

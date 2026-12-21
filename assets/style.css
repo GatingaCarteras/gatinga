@@ -88,3 +88,8 @@ footer{background:#000;color:#f9c9da;text-align:center;font-size:.92rem;padding:
 footer .firma{font-family:var(--display);font-style:italic;font-size:1.5rem;color:var(--blanco);margin:0 0 .4rem}
 footer p{margin:.15rem 0}
 footer a{color:var(--blanco)}
+.chips button.nuevas{background:var(--vino2);color:#fff;border-color:var(--vino2);font-weight:700;box-shadow:2px 2px 0 #000}
+.chips button.nuevas.on{background:#000;border-color:#000;box-shadow:0 0 0 2px var(--vino2)}
+.chips button[hidden]{display:none}
+.card{position:relative}
+.card.nueva::before{content:"Nueva";position:absolute;top:.5rem;left:.5rem;z-index:1;background:var(--vino2);color:#fff;font-size:.72rem;font-weight:700;line-height:1;padding:.3rem .6rem;border-radius:99px}

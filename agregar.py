@@ -8,6 +8,7 @@ Guarda en data/dropbox_procesados.json los archivos de Dropbox ya usados, para n
 Después hay que ejecutar: python3 build.py
 """
 import argparse, json, re, shutil, sys, unicodedata
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data" / "carteras.json"
@@ -38,7 +39,8 @@ if a.cmd == "nueva":
         k += 1; slug = f"{base}-{k}"
     d = ROOT / "fotos" / slug; d.mkdir(parents=True)
     shutil.copyfile(a.foto, d / "1.jpg")
-    bags.append({"slug": slug, "nombre": a.nombre, "precio": precio, "marca": a.marca, "descripcion": a.desc, "estado": "disponible"})
+    bags.append({"slug": slug, "nombre": a.nombre, "precio": precio, "marca": a.marca, "descripcion": a.desc, "estado": "disponible",
+                 "agregada": datetime.now(timezone(timedelta(hours=-4))).date().isoformat()})
     marcar(a.dropbox, f"nueva:{slug}")
     print("agregada", slug)
 else:
